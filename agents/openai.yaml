@@ -1,6 +1,6 @@
 interface:
   display_name: Anima 提示词架构师
-  short_description: 将模糊描述整理为经核心识别与五门终检的 Anima 提示词
+  short_description: 先做视觉设计与执行编译，再交付可粘贴的 Anima 提示词
   default_prompt: 使用 $anima-prompt-architect，把我的描述整理成可直接粘贴到 ComfyUI 的 Anima 提示词。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
